@@ -1,6 +1,6 @@
 **![isin]**
 > "is an element of"
-> Denotes membership of a set. E.g., ![isinex] means 2 is a real number.
+> Denotes membership of a set. E.g., ![isinex] means 2.5 is a real number.
 
 **degrees of freedom**
 > technical definition in certain fields (e.g., statistics), but here more or less synonymous with _dimension_, the minimum number of real numbers needed to describe each element of a set.
